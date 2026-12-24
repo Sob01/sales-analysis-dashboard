@@ -30,3 +30,33 @@ sales-analysis-dashboard/
 │   ├── customer_analysis.py    # Customer spend, frequency & segment metrics
 │   └── visualizations.py       # Interactive Plotly chart builders
 └── assets/                     # Dashboard screenshots
+```
+
+## Screenshots
+
+### KPI Overview
+![Dashboard Overview](assets/dashboard_overview.png)
+
+### Monthly Revenue & Profit Trends
+![Sales Trends](assets/sales_trends.png)
+
+### Product Performance Analysis
+![Product Analysis](assets/product_analysis.png)
+
+## Setup & Installation
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Sob01/sales-analysis-dashboard.git](https://github.com/Sob01/sales-analysis-dashboard.git)
+   cd sales-analysis-dashboard
+   ```
+2. Create and activate a virtual environment:
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate        # Windows
+   # source venv/bin/activate   # macOS/Linux
+   ```
+3. Install dependencies and run the dashboard:
+   ```bash
+   pip install -r requirements.txt
+   streamlit run app.py
+   ```
